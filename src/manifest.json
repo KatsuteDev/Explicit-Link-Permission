@@ -1,0 +1,32 @@
+{
+    "manifest_version": 3,
+
+    "name": "Explicit Link Permission",
+    "author": "Katsute",
+    "description": "Stop sites from opening links without permission",
+    "version": "1.0",
+    "homepage_url": "https://github.com/KatsuteDev/Explicit-Link-Permission",
+    "icons": {
+        "16": "icon16.png",
+        "48": "icon48.png",
+        "128": "icon128.png"
+    },
+
+    "minimum_chrome_version": "105",
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "",
+            "strict_min_version": "121.0",
+            "data_collection_permissions": {
+                "required": ["none"]
+            }
+        }
+    },
+
+    "permissions": [],
+    "content_scripts": [{
+        "matches": ["<all_urls>"],
+        "js": ["index.js"],
+        "run_at": "document_idle"
+    }]
+}
