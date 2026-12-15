@@ -1,6 +1,6 @@
 <div align="center">
     <a href="https://github.com/KatsuteDev/Explicit-Link-Permission#readme">
-        <img src="https://raw.githubusercontent.com/KatsuteDev/Explicit-Link-Permission/main/assets/icon.png" width=100 alt="(✔)">
+        <img src="https://raw.githubusercontent.com/KatsuteDev/Explicit-Link-Permission/main/assets/icon.png" width=100 alt="Explicit Link Permission logo">
     </a>
     <h3>Explicit Link Permission</h3>
     <p>Stop websites from opening links without permission.</p>
@@ -19,26 +19,13 @@
 
 #### Firefox (recommended)
 
-<a href="https://addons.mozilla.org/firefox/addon/github-red-issues"><img alt="Mozilla Firefox" width="48" valign="middle" src="https://raw.githubusercontent.com/KatsuteDev/Explicit-Link-Permission/main/assets/firefox.svg"></a>
+<a href="https://addons.mozilla.org/firefox/addon/"><img alt="Mozilla Firefox" width="48" valign="middle" src="https://raw.githubusercontent.com/KatsuteDev/Explicit-Link-Permission/main/assets/firefox.svg"></a>
 
 #### Chromium
 
 <a href="https://chrome.google.com/webstore/detail/"><img alt="Google Chrome" width="48" valign="middle" src="https://raw.githubusercontent.com/KatsuteDev/Explicit-Link-Permission/main/assets/chrome.svg"></a>
 <a href="https://chrome.google.com/webstore/detail/"><img alt="Microsoft Edge" width="48" valign="middle" src="https://raw.githubusercontent.com/KatsuteDev/Explicit-Link-Permission/main/assets/edge.svg"></a>
 <a href="https://chrome.google.com/webstore/detail/"><img alt="Opera" width="48" valign="middle" src="https://raw.githubusercontent.com/KatsuteDev/Explicit-Link-Permission/main/assets/opera.svg"></a>
-
-### Changes
-
-Reverts closed issues from purple to red on:
-
- * Issues
- * Pulls
- * Discussions
- * Hovercards
- * Search
- * Subscriptions
- * Project boards
- * Project tables
 
 ## &nbsp;
 
